@@ -8,11 +8,11 @@
 
 ## Problem
 Background:
-The Colab at Pace University has a marine/scientific grade 5x8 foot floating platform. The platform is solar powered and runs a YSI 6920 sensor package. On-board, the package includes turbidity, conductivity, temperature, dissolved oxygen, pH, and depth sensors.
+The Colab at Pace University has a scientific grade 5x8 foot floating platform. The platform is solar powered and runs a YSI 6920 sensor package. On-board, the package includes turbidity, conductivity, temperature, dissolved oxygen, pH, and depth sensors.
 ***
 
 Issue:
-A masters student at Pace, Leanne Keeley, wanted to predict these parameters but needed another stream of data to help train her mathematical models. Deploying another platform in Choate Pond at Pace would be cumbersome. There must be a cheap way to get a stream of data in an area without wifi- without using a data plan.
+A masters student at Pace, Leanne Keeley, wanted to predict these parameters but needed another stream of data to help train her mathematical models. Deploying another platform in Choate Pond at Pace would be cumbersome. There must be a cheap way to get a stream of data in an area without wifi, without using a data plan and that had more range than bluetooth (tested with HC-05).
 ***
 TLDR:
 We needed a cheap and easy to deploy unit that could take measurements to help train an algorithm to predict future values as well as audit our more accurate on-board temperature sensor. 
@@ -42,3 +42,6 @@ The solution was an Arduino Uno! It's modifiable, robust, and cheap. The Arduino
 * (1) SD card (mine was 32gb- overkill? I know, that's all I had!)
 * (1) Cardboard or plastic box to place the Arduino inside
 
+***
+
+Thank you Andreea, Dr. Ganis, John for helping me!
