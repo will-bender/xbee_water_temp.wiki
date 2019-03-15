@@ -5,7 +5,7 @@
 2. Solution
 3. Caveats
 4. Hardware
-![Temperature Sensor Rig](http://theworkharder.com/images/Sensor-design.jpg)
+![Temperature Sensor Rig](http://theworkharder.com/wp-content/uploads/2019/03/Sensor-design.jpg)
 ## Problem
 Background:
 The Colab at Pace University has a scientific grade 5x8 foot floating platform. The platform is solar powered and runs a YSI 6920 sensor package. On-board, the package includes turbidity, conductivity, temperature, dissolved oxygen, pH, and depth sensors.
